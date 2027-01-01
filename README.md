@@ -1,7 +1,7 @@
 # Eclipse Client website
 
-A static, English and German foundation for the planned official website at https://minecrafteclipseclient.github.io. It displays public article lists and individual articles without account authentication. GitHub Pages deployment has not been enabled by this change.
+Static GitHub Pages site for the official Eclipse Client project, in English and German. Serve the repository root over HTTP for local development, for example `python3 -m http.server 4316 --bind 127.0.0.1`.
 
-Serve the repository root with a local static HTTP server. The bundled news feed is empty. Set the endpoint in config.js to the HTTPS Eclipse Backend news endpoint once deployed, and allow this website origin on the backend. A static export of the same feed may be placed in news.json instead.
+Routes include Home, News, Download, Changelog and Docs. News reads the generated `api/v1` subtree. The private Eclipse-Backend workflow owns that subtree. Never edit generated articles in both repositories. Stable release assets come from Eclipse-Releases. The site handles an empty API or an unavailable release and renders article Markdown using safe DOM elements.
 
-The full-article URL is /?article=ARTICLE_ID. Provide that URL in the backend article model when the website is ready. Feed content is rendered as text. Use GitHub Pages for these static files and a separate host for the Fastify API and its optional PostgreSQL database.
+Retain the existing GitHub Pages source. For branch-based Pages deployment, use `main` and the repository root. Serve with `.nojekyll` so static API and assets are copied verbatim.
