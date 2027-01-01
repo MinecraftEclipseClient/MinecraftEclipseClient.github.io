@@ -2,122 +2,8 @@
   "schema": 1,
   "skins": [
     {
-      "id": "alex-skin",
-      "priority": 0,
-      "enabled": true,
-      "texture": "assets/99391ed9dff9581ec88daf23b9b028adc9ac91f52889edcff1c982d0923c0cff.png",
-      "model": "slim",
-      "author": "Minecraft",
-      "category": "original",
-      "translations": {
-        "en": {
-          "name": "Alex",
-          "description": "Default Skin"
-        },
-        "de": {
-          "name": "Alex",
-          "description": "Standardskin"
-        }
-      }
-    },
-    {
-      "id": "ari-skin",
-      "priority": 0,
-      "enabled": true,
-      "texture": "assets/b77bfca4ff607c1d72ad26867549fb7f0a9317c0811424a189d72cd0d47ca32a.png",
-      "model": "classic",
-      "author": "Minecraft",
-      "category": "original",
-      "translations": {
-        "en": {
-          "name": "Ari",
-          "description": "Default Skin"
-        },
-        "de": {
-          "name": "Ari",
-          "description": "Standardskin"
-        }
-      }
-    },
-    {
-      "id": "efe-skin",
-      "priority": 0,
-      "enabled": true,
-      "texture": "assets/fa3569f027caadcc17efbb1b46f8d0f2830c408cafc774e1f3bf573f4bb7c419.png",
-      "model": "slim",
-      "author": "Minecraft",
-      "category": "original",
-      "translations": {
-        "en": {
-          "name": "Efe",
-          "description": "Default Skin"
-        },
-        "de": {
-          "name": "Efe",
-          "description": "Standardskin"
-        }
-      }
-    },
-    {
-      "id": "kai-skin",
-      "priority": 0,
-      "enabled": true,
-      "texture": "assets/f5b3af3440257759f074ae07b630a65195d7222241dc7af1189b954cf7fc3f76.png",
-      "model": "classic",
-      "author": "Minecraft",
-      "category": "original",
-      "translations": {
-        "en": {
-          "name": "Kai",
-          "description": "Default Skin"
-        },
-        "de": {
-          "name": "Kai",
-          "description": "Standardskin"
-        }
-      }
-    },
-    {
-      "id": "makena-skin",
-      "priority": 0,
-      "enabled": true,
-      "texture": "assets/197307bf92fb9d3adb5808593c88e48ab152335cc4276db4127ccb82d010ca68.png",
-      "model": "slim",
-      "author": "Minecraft",
-      "category": "original",
-      "translations": {
-        "en": {
-          "name": "Makena",
-          "description": "Default Skin"
-        },
-        "de": {
-          "name": "Makena",
-          "description": "Standardskin"
-        }
-      }
-    },
-    {
-      "id": "noor-skin",
-      "priority": 0,
-      "enabled": true,
-      "texture": "assets/09f9306ed924b1adbb97837d4ca8d09d7057731a26cdecd2076bc8601f752589.png",
-      "model": "slim",
-      "author": "Minecraft",
-      "category": "original",
-      "translations": {
-        "en": {
-          "name": "Noor",
-          "description": "Default Skin"
-        },
-        "de": {
-          "name": "Noor",
-          "description": "Standardskin"
-        }
-      }
-    },
-    {
       "id": "steve-skin",
-      "priority": 0,
+      "priority": 9,
       "enabled": true,
       "texture": "assets/06628f9cef88520da742ab280a01677ce17c99717f964ed89ed791673121094c.png",
       "model": "classic",
@@ -135,8 +21,46 @@
       }
     },
     {
+      "id": "alex-skin",
+      "priority": 8,
+      "enabled": true,
+      "texture": "assets/99391ed9dff9581ec88daf23b9b028adc9ac91f52889edcff1c982d0923c0cff.png",
+      "model": "slim",
+      "author": "Minecraft",
+      "category": "original",
+      "translations": {
+        "en": {
+          "name": "Alex",
+          "description": "Default Skin"
+        },
+        "de": {
+          "name": "Alex",
+          "description": "Standardskin"
+        }
+      }
+    },
+    {
+      "id": "zuri-skin",
+      "priority": 7,
+      "enabled": true,
+      "texture": "assets/adc7f1b62cdf791096493d14c3edc8b36fd940e4bf10093fc48f461b0f0a3dba.png",
+      "model": "classic",
+      "author": "Minecraft",
+      "category": "original",
+      "translations": {
+        "en": {
+          "name": "Zuri",
+          "description": "Default Skin"
+        },
+        "de": {
+          "name": "Zuri",
+          "description": "Standardskin"
+        }
+      }
+    },
+    {
       "id": "sunny-skin",
-      "priority": 0,
+      "priority": 6,
       "enabled": true,
       "texture": "assets/c1cf854c5c244a9f07e84b2faba067c20d3cb1156899ca43f85f0efc9a954270.png",
       "model": "classic",
@@ -154,20 +78,96 @@
       }
     },
     {
-      "id": "zuri-skin",
-      "priority": 0,
+      "id": "noor-skin",
+      "priority": 5,
       "enabled": true,
-      "texture": "assets/adc7f1b62cdf791096493d14c3edc8b36fd940e4bf10093fc48f461b0f0a3dba.png",
+      "texture": "assets/09f9306ed924b1adbb97837d4ca8d09d7057731a26cdecd2076bc8601f752589.png",
+      "model": "slim",
+      "author": "Minecraft",
+      "category": "original",
+      "translations": {
+        "en": {
+          "name": "Noor",
+          "description": "Default Skin"
+        },
+        "de": {
+          "name": "Noor",
+          "description": "Standardskin"
+        }
+      }
+    },
+    {
+      "id": "makena-skin",
+      "priority": 4,
+      "enabled": true,
+      "texture": "assets/197307bf92fb9d3adb5808593c88e48ab152335cc4276db4127ccb82d010ca68.png",
+      "model": "slim",
+      "author": "Minecraft",
+      "category": "original",
+      "translations": {
+        "en": {
+          "name": "Makena",
+          "description": "Default Skin"
+        },
+        "de": {
+          "name": "Makena",
+          "description": "Standardskin"
+        }
+      }
+    },
+    {
+      "id": "kai-skin",
+      "priority": 3,
+      "enabled": true,
+      "texture": "assets/f5b3af3440257759f074ae07b630a65195d7222241dc7af1189b954cf7fc3f76.png",
       "model": "classic",
       "author": "Minecraft",
       "category": "original",
       "translations": {
         "en": {
-          "name": "Zuri",
+          "name": "Kai",
           "description": "Default Skin"
         },
         "de": {
-          "name": "Zuri",
+          "name": "Kai",
+          "description": "Standardskin"
+        }
+      }
+    },
+    {
+      "id": "efe-skin",
+      "priority": 2,
+      "enabled": true,
+      "texture": "assets/fa3569f027caadcc17efbb1b46f8d0f2830c408cafc774e1f3bf573f4bb7c419.png",
+      "model": "slim",
+      "author": "Minecraft",
+      "category": "original",
+      "translations": {
+        "en": {
+          "name": "Efe",
+          "description": "Default Skin"
+        },
+        "de": {
+          "name": "Efe",
+          "description": "Standardskin"
+        }
+      }
+    },
+    {
+      "id": "ari-skin",
+      "priority": 1,
+      "enabled": true,
+      "texture": "assets/b77bfca4ff607c1d72ad26867549fb7f0a9317c0811424a189d72cd0d47ca32a.png",
+      "model": "classic",
+      "author": "Minecraft",
+      "category": "original",
+      "translations": {
+        "en": {
+          "name": "Ari",
+          "description": "Default Skin"
+        },
+        "de": {
+          "name": "Ari",
           "description": "Standardskin"
         }
       }
