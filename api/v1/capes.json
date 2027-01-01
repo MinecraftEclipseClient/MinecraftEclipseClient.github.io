@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "capes": [
+    {
+      "id": "eclipse-orbit",
+      "priority": 0,
+      "enabled": true,
+      "texture": "assets/8a3dc05883da1cdf7ad454568cfaa896a7fd4f438373cd0fa82bb6191351ae59.png",
+      "official_id": null,
+      "official_alias": null,
+      "release_date": null,
+      "translations": {
+        "en": {
+          "name": "Eclipse Orbit",
+          "description": "Original pattern for local previews.",
+          "origin": "Eclipse Client",
+          "availability": "Developer Mode preview."
+        },
+        "de": {
+          "name": "Eclipse-Orbit",
+          "description": "Eigenständiges Muster für lokale Vorschauen.",
+          "origin": "Eclipse Client",
+          "availability": "Vorschau im Entwicklermodus."
+        }
+      }
+    }
+  ]
+}
