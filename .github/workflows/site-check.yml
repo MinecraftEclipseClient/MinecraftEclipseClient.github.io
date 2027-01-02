@@ -12,4 +12,6 @@ jobs:
           node-version: '24'
       - run: node --check site.js
       - run: node --check markdown.js
+      - run: node --check admin/redirect.js
+      - run: node --test scripts/admin-redirect.test.mjs
       - run: node scripts/check.mjs
