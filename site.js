@@ -121,6 +121,7 @@ async function render() {
   for (const [key,url] of Object.entries(paths)) {
     const item=anchor(t[key],url); if(key===page)item.setAttribute('aria-current','page'); nav.append(item);
   }
+  nav.append(anchor('Administration','/admin/'));
   document.querySelector('.preferences').replaceChildren(
     choose('Language',{en:'English',de:'Deutsch'},language,value=>{language=value;localStorage.setItem('language',value);void render();}),
     choose(t.theme,{system:t.system,light:t.light,dark:t.dark},theme,value=>{theme=value;localStorage.setItem('theme',value);document.documentElement.dataset.theme=theme;}));
